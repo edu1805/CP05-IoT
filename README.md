@@ -1,14 +1,14 @@
 # CP05 -IoT - Redes Neurais com Keras + Visão Computacional
 
-### **Integrantes**
+### **Integrantes** 👥
 - Eduardo do Nascimento Barriviera - **RM555309**
 - Thiago Lima de Freitas - **RM556795**
 
 ---
 ## Parte 1 - 🧠 Machine Learning com Keras e Scikit-learn
 
-Este projeto contém dois experimentos práticos de **aprendizado supervisionado** aplicando **Redes Neurais (Keras)** e **modelos clássicos do Scikit-learn**.  
-Os exercícios têm como objetivo comparar o desempenho entre abordagens de **classificação** e **regressão**.
+#### Este projeto contém dois experimentos práticos de **aprendizado supervisionado** aplicando **Redes Neurais (Keras)** e **modelos clássicos do Scikit-learn**.  
+#### Os exercícios têm como objetivo comparar o desempenho entre abordagens de **classificação** e **regressão**.
 
 ---
 
@@ -76,16 +76,16 @@ A **rede neural** teve resultados próximos, mas exige maior ajuste de hiperpar�
 ---
 
 ## 🧾 Dependências
-Para executar os experimentos, instale as bibliotecas abaixo:
+Para executar os experimentos instale as bibliotecas abaixo:
 
 ```bash
 pip install numpy pandas scikit-learn tensorflow matplotlib
 ```
 ---
 
-## Parte 2: Visão computacional.
+## Parte 2 - 💡 Visão computacional.
 
-### Este projeto utiliza **visão computacional** com **YOLOv5** e **OpenCV** para detectar motos em imagens e vídeos. O objetivo é identificar motos e status: **pronta para uso**, **em revisão**, **reservada**.
+#### Este projeto utiliza **visão computacional** com **YOLOv5** e **OpenCV** para detectar motos em imagens e vídeos. O objetivo é identificar motos e status: **pronta para uso**, **em revisão** e **reservada**.
 ---
 ## 🔍 O que o código faz?
 - Carrega um modelo YOLOv5 pré-treinado (yolov5s) para detectar objetos em tempo real.
@@ -109,9 +109,9 @@ pip install numpy pandas scikit-learn tensorflow matplotlib
 O projeto conta com **3 scripts principais**:
 | Arquivo | Tipo de entrada | Finalidade |
 |--------|------------------|------------|
-| `detectar_motos_simples.py` | 🎥 Vídeo | Detecta motos e marca como “pronta” com retângulo verde |
-| `detectar_motos_2.py` | 🎥 Vídeo | Detecta motos e marca como "em revisão" com retângulos amarelos |
-| `detectar_imagens.py` | 🖼️ Imagem | Detecta motos em uma imagem estática e amarca como "reservada" com retângulos azuis |
+| `detectar_motos_simples.py` | 🎥 Vídeo | Detecta motos e marca como "**Pronta**" com retângulo verde 🟢 |
+| `detectar_motos_2.py` | 🎥 Vídeo | Detecta motos e marca como "**Revisão**" com retângulos amarelos 🟡 |
+| `detectar_imagens.py` | 🖼️ Imagem | Detecta motos em uma imagem estática e amarca como "**Reservada**" com retângulos azuis 🔵 |
 
 Cada um pode ser usado separadamente dependendo da sua fonte de entrada e objetivo.
 
@@ -133,6 +133,10 @@ Antes de executar o projeto, você precisa ter:
 ```bash
 git clone https://github.com/edu1805/CP05-IoT.git
 cd seu-repositorio
+```
+depois entre na pasta do projeto:
+```bash
+cd visao_computacional
 ```
 ### 2. **Instale as dependências:**
 
