@@ -1,19 +1,22 @@
-# Parte 1 - 🧠 Machine Learning com Keras e Scikit-learn
+# CP05 -IoT - Redes Neurais com Keras + Visão Computacional
+
+### **Integrantes**
+- Eduardo do Nascimento Barriviera - **RM555309**
+- Thiago Lima de Freitas - **RM556795**
+
+---
+## Parte 1 - 🧠 Machine Learning com Keras e Scikit-learn
 
 Este projeto contém dois experimentos práticos de **aprendizado supervisionado** aplicando **Redes Neurais (Keras)** e **modelos clássicos do Scikit-learn**.  
 Os exercícios têm como objetivo comparar o desempenho entre abordagens de **classificação** e **regressão**.
 
 ---
 
-### **Integrantes**
-- Eduardo do Nascimento Barriviera - **RM555309**
-- Thiago Lima de Freitas - **RM556795**
-
 ## 🚩 Exercício 1 – Classificação Multiclasse
 
 ### 🗂️ Dataset
 **Wine Dataset (UCI)** — conjunto de dados com 13 atributos químicos de amostras de vinho, classificados em 3 tipos.
-
+> **Link Dataset:** https://archive.ics.uci.edu/dataset/109/wine
 ### ⚙️ Configuração do modelo (Keras)
 - 2 camadas ocultas com **32 neurônios** cada  
 - Função de ativação: **ReLU**  
@@ -44,7 +47,7 @@ O **RandomForestClassifier** apresentou desempenho levemente superior à rede ne
 
 ### 🗂️ Dataset
 **California Housing Dataset** — contém informações sobre características demográficas e econômicas de distritos na Califórnia, com o objetivo de prever o **valor médio das casas**.
-
+> **Link Dataset:** https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset
 ### ⚙️ Configuração do modelo (Keras)
 - 3 camadas ocultas com **64, 32 e 16 neurônios**
 - Função de ativação: **ReLU**
@@ -77,14 +80,12 @@ Para executar os experimentos, instale as bibliotecas abaixo:
 
 ```bash
 pip install numpy pandas scikit-learn tensorflow matplotlib
-
-
-
-# Parte 2: Visão computacional.
-
-### Este projeto utiliza **visão computacional** com **YOLOv5** e **OpenCV** para detectar motos em imagens e vídeos. O objetivo é identificar motos e status: **pronta para uso**, **em revisão**, **reservada**.
+```
 ---
 
+## Parte 2: Visão computacional.
+
+### Este projeto utiliza **visão computacional** com **YOLOv5** e **OpenCV** para detectar motos em imagens e vídeos. O objetivo é identificar motos e status: **pronta para uso**, **em revisão**, **reservada**.
 ---
 ## 🔍 O que o código faz?
 - Carrega um modelo YOLOv5 pré-treinado (yolov5s) para detectar objetos em tempo real.
