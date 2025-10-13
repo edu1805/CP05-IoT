@@ -172,3 +172,5 @@ python detectar_imagens.py
 para ver motos detectadas em uma imagem como "reservado".
 
 > **🔴 Para encerrar o vídeo a qualquer momento, pressione a tecla Q.**
+---
+### 🎥 Link demonstração do projeto rodando e funcionando: https://youtu.be/8OcEb4dHPF0
