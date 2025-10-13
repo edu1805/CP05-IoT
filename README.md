@@ -1,10 +1,89 @@
+# Parte 1 - 🧠 Machine Learning com Keras e Scikit-learn
+
+Este projeto contém dois experimentos práticos de **aprendizado supervisionado** aplicando **Redes Neurais (Keras)** e **modelos clássicos do Scikit-learn**.  
+Os exercícios têm como objetivo comparar o desempenho entre abordagens de **classificação** e **regressão**.
+
+---
+
+### **Integrantes**
+- Eduardo do Nascimento Barriviera - **RM555309**
+- Thiago Lima de Freitas - **RM556795**
+
+## 🚩 Exercício 1 – Classificação Multiclasse
+
+### 🗂️ Dataset
+**Wine Dataset (UCI)** — conjunto de dados com 13 atributos químicos de amostras de vinho, classificados em 3 tipos.
+
+### ⚙️ Configuração do modelo (Keras)
+- 2 camadas ocultas com **32 neurônios** cada  
+- Função de ativação: **ReLU**  
+- Camada de saída com **3 neurônios (Softmax)**  
+- Função de perda: **categorical_crossentropy**  
+- Otimizador: **Adam**
+
+### 🧩 Comparação
+Modelos testados:
+- **Rede Neural (Keras)**
+- **RandomForestClassifier (Scikit-learn)**
+- **LogisticRegression (Scikit-learn)**
+
+### 📊 Resultados esperados
+
+| Modelo | Acurácia (%) | Observações |
+|--------|---------------|-------------|
+| Rede Neural (Keras) | 95 – 98 | Bom desempenho, aprende padrões complexos. |
+| RandomForestClassifier | 96 – 100 | Melhor desempenho, excelente em dados tabulares pequenos. |
+| LogisticRegression | 93 – 96 | Simples, mas eficiente para problemas lineares. |
+
+### 💬 Conclusão
+O **RandomForestClassifier** apresentou desempenho levemente superior à rede neural, mostrando que modelos de árvore podem ser mais eficazes em conjuntos de dados pequenos e estruturados como o *Wine Dataset*.
+
+---
+
+## 🚩 Exercício 2 – Regressão
+
+### 🗂️ Dataset
+**California Housing Dataset** — contém informações sobre características demográficas e econômicas de distritos na Califórnia, com o objetivo de prever o **valor médio das casas**.
+
+### ⚙️ Configuração do modelo (Keras)
+- 3 camadas ocultas com **64, 32 e 16 neurônios**
+- Função de ativação: **ReLU**
+- Camada de saída: **1 neurônio (Linear)**
+- Função de perda: **MSE (Mean Squared Error)**
+- Otimizador: **Adam**
+
+### 🧩 Comparação
+Modelos testados:
+- **Rede Neural (Keras)**
+- **LinearRegression (Scikit-learn)**
+- **RandomForestRegressor (Scikit-learn)**
+
+### 📊 Resultados típicos (métricas de erro)
+
+| Modelo | RMSE ↓ | MAE ↓ | Observações |
+|--------|---------|--------|-------------|
+| Rede Neural (Keras) | ~0.55 – 0.65 | ~0.40 – 0.50 | Bom resultado após normalização e tuning. |
+| Linear Regression | ~0.75 – 0.85 | ~0.55 – 0.65 | Modelo linear, não capta complexidades. |
+| RandomForestRegressor | ~0.40 – 0.50 | ~0.30 – 0.40 | Melhor desempenho geral, alto poder de generalização. |
+
+### 💬 Conclusão
+O **RandomForestRegressor** apresentou o menor erro (RMSE e MAE), mostrando ser o modelo mais eficaz para prever o valor médio das casas.  
+A **rede neural** teve resultados próximos, mas exige maior ajuste de hiperparâmetros e mais tempo de treinamento.
+
+---
+
+## 🧾 Dependências
+Para executar os experimentos, instale as bibliotecas abaixo:
+
+```bash
+pip install numpy pandas scikit-learn tensorflow matplotlib
+
+
+
 # Parte 2: Visão computacional.
 
 ### Este projeto utiliza **visão computacional** com **YOLOv5** e **OpenCV** para detectar motos em imagens e vídeos. O objetivo é identificar motos e status: **pronta para uso**, **em revisão**, **reservada**.
 ---
-### **Integrantes**
-- Eduardo do Nascimento Barriviera - **RM555309**
-- Thiago Lima de Freitas - **RM556795**
 
 ---
 ## 🔍 O que o código faz?
